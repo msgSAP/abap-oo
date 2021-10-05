@@ -1,31 +1,36 @@
-# Chapters
+# Exercises ABAP Objects
 
-### [1. Analysis and Design – UML](./01_Design.md)
+In these exercises, you can use your previous solution and add the next exercise to it.
+If you need a clean state, you can also copy the solution of the previous exercise, and continue from that.
 
-### [2. Basics – Creating Classes](./02_CreatingClasses.md)
+## Chapters
 
-### [3. Basics – Instantiating Objects](./03_InstantiatingObjects.md)
+### [Chapter 3: Analysis and Design – UML](./01_Design.md)
 
-### [4. Basics – Calling Methods](./04_Calling Methods.md)
+### [Chapter 4: Basics - Creating Classes](./02_CreatingClasses.md)
 
-### [5. Basics – Constructor](./05_Constructor.md)
+### [Chapter 4: Basics - Instantiating Objects](./03_InstantiatingObjects.md)
 
-### [6. Basics – Calling Private Methods](./06_CallingPrivateMethods.md)
+### [Chapter 4: Basics - Calling Methods](./04_Calling Methods.md)
 
-### [7. Inheritance – Creating Class Hierarchies](./07_Inheritance.md)
+### [Chapter 4: Basics – Constructor](./05_Constructor.md)
 
-### [8. Casting – Polymorphy](./08_Polymorphy.md)
+### [Chapter 4: Basics – Calling Private Methods](./06_CallingPrivateMethods.md)
 
-### [9. Exceptions – Defining, Triggering, Propagating and Catching](./09_Exceptions.md)
+### [Chapter 5: Inheritance – Creating Class Hierarchies](./07_Inheritance.md)
 
-### [10. Interfaces – Defining Interfaces](./10_DefiningInterfaces.md)
+### [Chapter 6: Casting – Polymorphy](./08_Polymorphy.md)
 
-### [11. Interfaces – Implementing Interfaces](./11_ImplementingInterfaces.md)
+### [Chapter 7: Exceptions – Defining, Triggering, Propagating and Catching](./09_Exceptions.md)
 
-### [12. Events – Raising and Handling Events](./12_Events.md)
+### [Chapter 8: Interfaces – Defining Interfaces](./10_DefiningInterfaces.md)
 
-### [13. Global Classes/Interfaces – Recap](./13_GlobalClasses.md)
+### [Chapter 8: Interfaces – Implementing Interfaces](./11_ImplementingInterfaces.md)
 
-### [14. Advanced Techniques – Singleton Classes](./14_Singleton.md)
+### [Chapter 9: Events – Raising and Handling Events](./12_Events.md)
 
-### [15. (Optional) Advanced Techniques – Friend Relationships](./15_Friends.md)
+### [Chapter 10: Global Classes/Interfaces – Recap](./13_GlobalClasses.md)
+
+### [Chapter 11: Advanced Techniques – Singleton Classes](./14_Singleton.md)
+
+### [(Optional) Chapter 12:  Advanced Techniques – Friend Relationships](./15_Friends.md)
