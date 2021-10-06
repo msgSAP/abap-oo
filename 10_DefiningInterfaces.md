@@ -4,7 +4,7 @@ When you have finished this exercise, you are able to:
 
 - Define and implement interfaces
 
-Solution: [zcl_main_airplane_e10](solutions/Chapter%208%20Interfaces%20-%20Defining%20Interfaces)
+Solution: [zcl_main_airplane_e10, uml](solutions/Chapter%208%20Interfaces%20-%20Defining%20Interfaces)
 
 The classes `lcl_rental` and `lcl_hotel` were added to the UML diagram below.
 During the exercise the classes `lcl_rental`, `lcl_carrier` and later `lcl_hotel` shall outsource common services
