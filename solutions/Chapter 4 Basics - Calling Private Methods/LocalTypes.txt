@@ -26,7 +26,7 @@ CLASS lcl_airplane DEFINITION.
 
     METHODS get_technical_attributes
       IMPORTING im_planetype     TYPE /dmo/plane_type_id
-      EXPORTING ex_weight        TYPE i.
+      EXPORTING ex_weight        TYPE ZRAPH_##_AIRPLANE_WEIGHT.
 ENDCLASS.
 
 
