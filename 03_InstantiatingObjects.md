@@ -4,7 +4,7 @@ When you have finished this exercise, you are able to:
 
 - Instantiate objects.
 
-Solution:	ZCL_THK_MAIN_AIRPLANE_E3
+Solution: [zcl_main_airplane_e3](solutions/Chapter%204%20Basics%20-%20Instantiating%20Objects)
 
 1. In the main method: Define a reference variable, which points to objects of class `lcl_airplane`.
 
