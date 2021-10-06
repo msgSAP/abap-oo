@@ -11,8 +11,8 @@ CLASS zcx_unknown_planetype DEFINITION
 
     CONSTANTS:
       BEGIN OF default_text,
-        msgid TYPE symsgid VALUE 'ZRAPH_CM_THK_MSGS',
-        msgno TYPE symsgno VALUE '001',
+        msgid TYPE symsgid VALUE 'Z_##_YOUR_MESSAGE_CLASS',
+        msgno TYPE symsgno VALUE '001', " change if you used another message number for this message
         attr1 TYPE scx_attrname VALUE '',
         attr2 TYPE scx_attrname VALUE '',
         attr3 TYPE scx_attrname VALUE '',

@@ -54,7 +54,7 @@ CLASS lcl_airplane DEFINITION.
       IMPORTING im_planetype     TYPE /dmo/plane_type_id
       EXPORTING ex_weight        TYPE i
                 ex_tank_capacity TYPE i
-      RAISING   zraph_cx_thk_unknown_planetype.
+      RAISING   zcx_##_unknown_planetype.
 ENDCLASS.
 
 
@@ -73,7 +73,7 @@ CLASS lcl_airplane IMPLEMENTATION.
             IMPORTING ex_weight = DATA(l_weight)
         ).
         im_out->write( |{ me->name }: { me->planetype }, weight: { l_weight }| ).
-      CATCH zraph_cx_thk_unknown_planetype INTO DATA(lx_unknown_planetype).
+      CATCH zcx_##_unknown_planetype INTO DATA(lx_unknown_planetype).
         im_out->write( lx_unknown_planetype->get_text(  ) ).
         im_out->write( lx_unknown_planetype->planetype ).
         im_out->write( |{ me->name }: { me->planetype }, weight: unknown| ).
@@ -90,12 +90,12 @@ CLASS lcl_airplane IMPLEMENTATION.
 
   METHOD get_technical_attributes.
     SELECT SINGLE weight
-        FROM zraph_thk_airpln
+        FROM zraph_##_airpln
         WHERE type_id = @im_planetype
         INTO @ex_weight.
 
     IF sy-subrc NE 0.
-      RAISE EXCEPTION TYPE zraph_cx_thk_unknown_planetype EXPORTING im_planetype = im_planetype.
+      RAISE EXCEPTION TYPE zcx_##_unknown_planetype EXPORTING im_planetype = im_planetype.
     ENDIF.
   ENDMETHOD.
 

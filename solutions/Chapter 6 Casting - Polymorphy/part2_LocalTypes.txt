@@ -56,7 +56,7 @@ CLASS lcl_airplane IMPLEMENTATION.
 
   METHOD get_technical_attributes.
     SELECT SINGLE weight
-        FROM zraph_thk_airpln
+        FROM zraph_##_airpln
         WHERE type_id = @im_planetype
         INTO @ex_weight.
 
