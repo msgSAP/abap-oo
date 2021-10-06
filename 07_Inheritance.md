@@ -1,4 +1,4 @@
-# Inheritance – Creating Class Hierarchies
+# Chapter 5: Inheritance - Creating Class Hierarchies
 
 When you have finished this exercise, you are able to:
 

@@ -1,4 +1,4 @@
-# Casting – Polymorphy
+# Chapter 6: Casting - Polymorphy
 
 When you have finished this exercise, you are able to:
 

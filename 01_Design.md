@@ -1,4 +1,4 @@
-# Analysis and Design – UML
+# Chapter 3: Analysis and Design - UML
 
 When you have finished this exercise, you are able to:
 

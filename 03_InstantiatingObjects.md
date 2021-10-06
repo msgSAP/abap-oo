@@ -1,4 +1,4 @@
-# Basics – Instantiating Objects
+# Chapter 4: Basics - Instantiating Objects
 
 When you have finished this exercise, you are able to:
 

@@ -1,4 +1,4 @@
-# Basics – Creating Classes
+# Chapter 4: Basics - Creating Classes
 
 When you have finished this exercise, you are able to:
 

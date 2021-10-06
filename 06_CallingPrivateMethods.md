@@ -1,4 +1,4 @@
-# Basics – Calling Private Methods
+# Chapter 4: Basics - Calling Private Methods
 
 When you have finished this exercise, you are able to:
 

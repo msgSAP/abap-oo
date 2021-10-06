@@ -1,4 +1,4 @@
-# Basics – Calling Methods
+# Chapter 4: Basics - Calling Methods
 
 When you have finished this exercise, you are able to:
 
