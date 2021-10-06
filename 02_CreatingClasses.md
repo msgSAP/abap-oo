@@ -4,9 +4,7 @@ When you have finished this exercise, you are able to:
 
 - Create an ABAP local class
 
-Solution:	ZCL_THK_MAIN_AIRPLANE_E2
-
-Solution: [zcl_thk_main_airplane_e2](solutions/Chapter%204%20Basics%20-%20Creating%20Classes)
+Solution: [zcl_main_airplane_e2](solutions/Chapter%204%20Basics%20-%20Creating%20Classes)
 
 ### General note
 We are using `out->write()` to display data on the console.
@@ -44,7 +42,9 @@ Example:
    Upon every call of this method, the static member `number_of_airplanes` shall be incremented by one.
 
    4. The class shall contain another public instance method `display_attributes` for displaying the instance attributes.
-   Declare the method and implement it, using the imported `out` reference as described in the general note above.
+   Declare the method and add an empty implementation.
+   Add an importing parameter for writing data to the console, as explained in the general note above.
 
-   5. Declare and implement the public static method `display_number_of_airplanes` (for displaying the attribute
-      `number_of_airplanes`).
+   5. Declare the public static method `display_number_of_airplanes` (for displaying the attribute
+      `number_of_airplanes`), and add an empty implementation.
+   This method will also need the importing parameter for writing data to the console.

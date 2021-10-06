@@ -32,11 +32,9 @@ CLASS lcl_airplane IMPLEMENTATION.
     lcl_airplane=>number_of_airplanes = lcl_airplane=>number_of_airplanes + 1.
   ENDMETHOD.
   METHOD display_attributes.
-    im_out->write( |{ me->name }: { me->planetype }| ).
   ENDMETHOD.
 
   METHOD display_number_of_airplanes.
-    im_out->write( |Number of airplanes: { lcl_airplane=>number_of_airplanes }| ).
   ENDMETHOD.
 
 
