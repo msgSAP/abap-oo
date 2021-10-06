@@ -1,10 +1,9 @@
 SELECT COUNT( * ) FROM zraph_hotel INTO @DATA(hotel_count).
-    IF hotel_count = 0.
-      RETURN.
-    ENDIF.
+CHECK hotel_count > 0.
 
-    SELECT travel_id, begin_date, end_date, total_price, currency_code FROM /dmo/travel INTO TABLE @DATA(travels).
-    SELECT hotel_id FROM zraph_hotel INTO TABLE @DATA(hotels).
+SELECT travel_uuid, begin_date, end_date, total_price, currency_code FROM /dmo/a_travel_d INTO TABLE @DATA(travels).
+SELECT hotel_id FROM zraph_hotel INTO TABLE @DATA(hotels).
+
     LOOP AT travels ASSIGNING FIELD-SYMBOL(<travel>).
           DATA(index) = sy-tabix.
           READ TABLE hotels INDEX index MOD hotel_count + 1 INTO DATA(hotel).
