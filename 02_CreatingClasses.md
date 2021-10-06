@@ -19,7 +19,7 @@ Example:
 
 ### Exercise
 
-1. Create the main class ZCL_##_MAIN_AIRPLANE (##: user number/initials)
+1. Create the main class `ZCL_##_MAIN_AIRPLANE` (##: user number/initials)
 
 2. Create the class `lcl_airplane` in the Local Types of that class
 
