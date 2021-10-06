@@ -1,0 +1,62 @@
+
+
+    DATA room_rsv_data TYPE STANDARD TABLE OF zraph_##_room_rsv WITH KEY room_rsv_uuid parent_uuid.
+    SELECT COUNT( * ) FROM zraph_hotel INTO @DATA(hotel_count).
+    IF hotel_count = 0.
+        out->write( 'Keine Hoteldaten gefunden.' ).
+        RETURN.
+    ENDIF.
+
+    SELECT travel_uuid, begin_date, end_date, total_price, currency_code FROM /dmo/a_travel_d INTO TABLE @DATA(travels).
+    SELECT hotel_id FROM zraph_hotel INTO TABLE @DATA(hotels).
+
+    LOOP AT travels ASSIGNING FIELD-SYMBOL(<travel>).
+      DATA(index) = sy-tabix.
+      READ TABLE hotels INDEX index MOD hotel_count + 1 INTO DATA(hotel).
+      IF index MOD 4 <= 2.
+        APPEND VALUE #( parent_uuid      = <travel>-travel_uuid
+                        room_rsv_uuid  = cl_system_uuid=>create_uuid_x16_static( )
+                        room_rsv_id    = '000001'
+                        hotel_id       = hotel-hotel_id
+                        begin_date     = <travel>-begin_date
+                        end_date       = <travel>-end_date
+                        room_type      = 'S'
+                        room_rsv_price = <travel>-total_price * '0.15'
+                        currency_code  = <travel>-currency_code ) TO room_rsv_data.
+        IF index MOD 4 = 1.
+          APPEND VALUE #( parent_uuid    = <travel>-travel_uuid
+                          room_rsv_uuid  = cl_system_uuid=>create_uuid_x16_static( )
+                          room_rsv_id    = '000002'
+                          hotel_id       = hotel-hotel_id
+                          begin_date     = <travel>-begin_date
+                          end_date       = <travel>-end_date
+                          room_type      = 'D'
+                          room_rsv_price = <travel>-total_price * '0.25'
+                          currency_code  = <travel>-currency_code ) TO room_rsv_data.
+        ELSEIF index MOD 4 = 2.
+          APPEND VALUE #( parent_uuid    = <travel>-travel_uuid
+                          room_rsv_uuid  = cl_system_uuid=>create_uuid_x16_static( )
+                          room_rsv_id    = '000002'
+                          hotel_id       = hotel-hotel_id
+                          begin_date     = <travel>-begin_date
+                          end_date       = <travel>-end_date
+                          room_type      = 'F'
+                          room_rsv_price = <travel>-total_price * '0.4'
+                          currency_code  = <travel>-currency_code ) TO room_rsv_data.
+        ENDIF.
+      ENDIF.
+      IF index MOD 4 = 3.
+        APPEND VALUE #( parent_uuid    = <travel>-travel_uuid
+                        room_rsv_uuid  = cl_system_uuid=>create_uuid_x16_static( )
+                        room_rsv_id    = '000001'
+                        hotel_id       = hotel-hotel_id
+                        begin_date     = <travel>-begin_date
+                        end_date       = <travel>-end_date
+                        room_type      = 'E'
+                        room_rsv_price = <travel>-total_price * '0.7'
+                        currency_code  = <travel>-currency_code ) TO room_rsv_data.
+      ENDIF.
+    ENDLOOP.
+
+    INSERT zraph_##_room_rsv FROM TABLE @room_rsv_data.
+
