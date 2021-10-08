@@ -5,8 +5,9 @@ When you have finished this exercise, you are able to:
 - Describe polymorphy
 - Use generic programming
 
-Solution 1:	[zcl_main_airplane_e8](solutions/Chapter%206%20Casting%20-%20Polymorphy)
-
+Solution: [zcl_main_airplane_e8, zcl_main_airplane_e8_2](solutions/Chapter%206%20Casting%20-%20Polymorphy)\
+The part1 files are a solution after solving step 1, you can use it to debug and answer the last questions of step 1. 
+part2 is a solution after solving the full exercise.
 
 1. Expand your existing main method:
 
