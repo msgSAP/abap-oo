@@ -11,7 +11,7 @@ Solution 1:	[zcl_main_airplane_e8](solutions/Chapter%206%20Casting%20-%20Polymor
 1. Expand your existing main method:
 
     - If it does not already exist, create an internal table for buffering airplane objects.
-    The tables line type shall be `REF TO lcl_airplane`.
+      The tables line type shall be `REF TO lcl_airplane`.
     - Try inserting the already existing airplane objects (airplanes, passenger planes and cargo planes) into the internal table.
     - The table shall be scanned within a loop using an auxiliary variable of appropriate type.
     - Display the attributes of every airplane using `display_attributes` within the `LOOP` statement.
@@ -27,7 +27,7 @@ Solution 1:	[zcl_main_airplane_e8](solutions/Chapter%206%20Casting%20-%20Polymor
 3. Add the following public instance methods to lcl_carrier:
 
     - A method `add_airplane`, which adds airplanes to the airplane list within the `lcl_carrier` object.
-    The given parameter is a reference to the `lcl_airplane` class.
+      The given parameter is a reference to the `lcl_airplane` class.
     - A method `display_airplanes`, which displays the airplanes from the airplane_list using the method `display_attributes` from the `lcl_airplane` class.
     - A method `display_attributes`, which displays the carrier’s attributes. Attributes are their name and the planes they own.
 
