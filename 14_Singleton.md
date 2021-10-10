@@ -17,7 +17,7 @@ Solution: [zcl\_##\_singleton, zcl_##_singleton_main](solutions/Chapter%2011%20A
     - The class shall contain a method `get_instance`, returning the object reference.
     - What is the reason the method `get_instance` has to be static?
 
-2. Create a new global class with a main method (implementing interface `if_oo_adt_classrun`).
+2. Create a new global class `ZCL_##_SINGLETON_MAIN` with a main method (implementing interface `if_oo_adt_classrun`).
 
 3. Verify your singleton design in the main method:
 
