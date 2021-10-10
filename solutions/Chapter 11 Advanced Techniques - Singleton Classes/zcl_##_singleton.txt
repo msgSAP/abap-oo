@@ -1,0 +1,29 @@
+CLASS zcl_##_singleton DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PRIVATE .
+
+  PUBLIC SECTION.
+    DATA shared_text  TYPE string VALUE 'initial value'.
+    CLASS-METHODS class_constructor.
+
+    CLASS-METHODS get_instance
+      RETURNING VALUE(re_instance) TYPE REF TO zcl_##_singleton.
+
+  PRIVATE SECTION.
+    CLASS-DATA instance TYPE REF TO zcl_##_singleton.
+
+ENDCLASS.
+
+
+
+CLASS zcl_##_singleton IMPLEMENTATION.
+  METHOD class_constructor.
+    zcl_##_singleton=>instance = NEW #(  ).
+  ENDMETHOD.
+
+  METHOD get_instance.
+    re_instance = zcl_##_singleton=>instance.
+  ENDMETHOD.
+
+ENDCLASS.

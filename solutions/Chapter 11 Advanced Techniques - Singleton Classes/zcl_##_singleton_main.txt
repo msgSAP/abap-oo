@@ -1,0 +1,36 @@
+CLASS zcl_##_singleton_main DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION.
+
+    INTERFACES if_oo_adt_classrun .
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+ENDCLASS.
+
+
+
+CLASS zcl_##_singleton_main IMPLEMENTATION.
+
+
+  METHOD if_oo_adt_classrun~main.
+    DATA: l_singleton1 TYPE REF TO zcl_##_singleton,
+          l_singleton2 TYPE REF TO zcl_##_singleton.
+
+    l_singleton1 = zcl_##_singleton=>get_instance( ).
+
+    l_singleton2 = zcl_##_singleton=>get_instance( ).
+
+    out->write( l_singleton1->shared_text ).
+    out->write( l_singleton2->shared_text ).
+
+    l_singleton1->shared_text = 'new text'.
+
+    out->write( l_singleton1->shared_text ).
+    out->write( l_singleton2->shared_text ).
+
+
+  ENDMETHOD.
+ENDCLASS.
