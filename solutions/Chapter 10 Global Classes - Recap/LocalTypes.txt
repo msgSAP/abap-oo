@@ -1,6 +1,6 @@
 *"* use this source file for the definition and implementation of
 *"* local helper classes, interface definitions and type
-*"* declarationsENDCLASS.
+*"* declarations
 CLASS lcl_rental DEFINITION.
   PUBLIC SECTION.
     METHODS constructor

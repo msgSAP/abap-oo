@@ -1,6 +1,6 @@
 *"* use this source file for the definition and implementation of
 *"* local helper classes, interface definitions and type
-*"* declarationsENDCLASS.
+*"* declarations
 INTERFACE lif_partner.
   METHODS display_partner
     IMPORTING im_out TYPE REF TO if_oo_adt_classrun_out.
