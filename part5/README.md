@@ -5,7 +5,7 @@ When you have finished this exercised, you are able to:
 - Add a constructor to a class
 - Instantiate an object using a constructor
 
-Solution: Solution: [zcl_main_airplane_e5](solutions/Chapter%204%20Basics%20-%20Constructor)
+Solution: Solution: [zcl_main_airplane_e5](solution)
 
 1. Create a constructor for your class `lcl_airplane`.
    The easiest way to do so is to refactor the method `set_attributes` (which will not be used anymore) into a constructor.

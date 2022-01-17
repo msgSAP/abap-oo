@@ -5,7 +5,7 @@ When you have finished this exercise, you are able to:
 - Define and implement interfaces
 - Use polymorphy regarding interfaces
 
-Solution: [zcl_main_airplane_e11, uml](solutions/Chapter%208%20Interfaces%20-%20Implementing%20Interfaces)
+Solution: [zcl_main_airplane_e11, uml](solution)
 
 1. The class `lcl_travel_agency` shall be added to the current UML diagram (see below). 
    It shall be able to access the classes `lcl_rental`, `lcl_carrier` and `lcl_hotel` using the interface `lif_partner`.

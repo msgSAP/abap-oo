@@ -4,7 +4,7 @@ When you have finished this exercise, you are able to:
 
 - Create and edit global classes and interfaces, using Eclipse
 
-Solution: [zcl\_##\_hotel, zif_##_partner, zcl_main_airplane_e13](solutions/Chapter%2010%20Global%20Classes%20-%20Recap) 
+Solution: [zcl\_##\_hotel, zif_##_partner, zcl_main_airplane_e13](solution) 
 
 A travel agency communicates with its business partners. Those partners shall be the contracted hotels.
 

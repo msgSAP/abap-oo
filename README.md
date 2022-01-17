@@ -5,32 +5,32 @@ If you need a clean state, you can also copy the solution of the previous exerci
 
 ## Chapters
 
-### [Chapter 3: Analysis and Design - UML](01_Design.md)
+### [Chapter 3: Analysis and Design - UML](part1/README.md)
 
-### [Chapter 4: Basics - Creating Classes](02_CreatingClasses.md)
+### [Chapter 4: Basics - Creating Classes](part2/README.md)
 
-### [Chapter 4: Basics - Instantiating Objects](03_InstantiatingObjects.md)
+### [Chapter 4: Basics - Instantiating Objects](part3/README.md)
 
-### [Chapter 4: Basics - Calling Methods](04_CallingMethods.md)
+### [Chapter 4: Basics - Calling Methods](part4/README.md)
 
-### [Chapter 4: Basics - Constructor](05_Constructor.md)
+### [Chapter 4: Basics - Constructor](part5/README.md)
 
-### [Chapter 4: Basics - Calling Private Methods](06_CallingPrivateMethods.md)
+### [Chapter 4: Basics - Calling Private Methods](part6/README.md)
 
-### [Chapter 5: Inheritance - Creating Class Hierarchies](07_Inheritance.md)
+### [Chapter 5: Inheritance - Creating Class Hierarchies](part7/README.md)
 
-### [Chapter 6: Casting - Polymorphy](08_Polymorphy.md)
+### [Chapter 6: Casting - Polymorphy](part8/README.md)
 
-### [Chapter 7: Exceptions - Defining, Triggering, Propagating and Catching](09_Exceptions.md)
+### [Chapter 7: Exceptions - Defining, Triggering, Propagating and Catching](part9/README.md)
 
-### [Chapter 8: Interfaces - Defining Interfaces](10_DefiningInterfaces.md)
+### [Chapter 8: Interfaces - Defining Interfaces](part10/README.md)
 
-### [Chapter 8: Interfaces - Implementing Interfaces](11_ImplementingInterfaces.md)
+### [Chapter 8: Interfaces - Implementing Interfaces](part11/README.md)
 
-### [Chapter 9: Events - Raising and Handling Events](12_Events.md)
+### [Chapter 9: Events - Raising and Handling Events](part12/README.md)
 
-### [Chapter 10: Global Classes/Interfaces - Recap](13_GlobalClasses.md)
+### [Chapter 10: Global Classes/Interfaces - Recap](part13/README.md)
 
-### [Chapter 11: Advanced Techniques - Singleton Classes](14_Singleton.md)
+### [Chapter 11: Advanced Techniques - Singleton Classes](part14/README.md)
 
-### [(Optional) Chapter 12:  Advanced Techniques - Friend Relationships](15_Friends.md)
+### [(Optional) Chapter 12:  Advanced Techniques - Friend Relationships](part15/README.md)

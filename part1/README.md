@@ -2,9 +2,9 @@
 
 When you have finished this exercise, you are able to:
 
-- Create an UML class diagram
+- Create a UML class diagram
 
-Solution: [UML](solutions/Chapter%203%20Analysis%20and%20Design%20-%20UML/carrier_class_diagram.png)
+Solution: [UML](solution/carrier_class_diagram.png)
 
 An airline wants to organize their planes.
 
@@ -16,6 +16,6 @@ An airline wants to organize their planes.
     - Passenger plane: lcl_passenger_plane
     - Cargo plane: lcl_cargo_plane
 
-3. Think about useful attributes and methods for each class and add them to the diagram.
+2. Think about useful attributes and methods for each class and add them to the diagram.
 
-4. Draw the relationships between classes and specify possible cardinalities.
+3. Draw the relationships between classes and specify possible cardinalities.

@@ -7,7 +7,7 @@ When you have finished this exercise, you are able to:
 - Propagate class based exceptions
 - Catch and handle class based exceptions
 
-Solution: [zcl_main_airplane_e9, zcx_unknown_planetype](solutions/Chapter%207%20Exceptions%20-%20Defining,%20Triggering,%20Propagating%20and%20Catching)
+Solution: [zcl_main_airplane_e9, zcx_unknown_planetype](solution)
 
 1. Define a global exception class `ZCX_##_UNKNOWN_PLANETYPE`.
    Choose the super class so that handling or propagating is mandatory by syntax.
