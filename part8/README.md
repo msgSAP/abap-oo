@@ -6,7 +6,7 @@ When you have finished this exercise, you are able to:
 - Use generic programming
 
 Solution: [Link](solution/solution.md)\
-The solution has two parts, the first contains the solution after implementing the first step.
+The solution has two parts, the first part contains the solution after implementing the first step.
 You can use it to debug and answer the last questions of step 1. 
 The second part is the full solution after implementing all steps.
 

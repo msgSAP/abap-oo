@@ -20,7 +20,7 @@ Example:
 
 ### Exercise
 
-1. Create the main class `ZCL_##_MAIN_AIRPLANE` (##: user number/initials)
+1. Create the main class `Z_##_MAIN_AIRPLANE` (##: user number/initials)
 
 2. Create the class `lcl_airplane` in the Local Types of that class
 
@@ -44,9 +44,9 @@ Example:
        Upon every call of this method, the static member `number_of_airplanes` shall be incremented by one.
 
     5. The class shall contain another public instance method `display_attributes` for displaying the instance attributes.
-       Declare the method and add an empty implementation.
+       Declare the method and add an empty implementation. (Method does nothing yet)
        Add an importing parameter for writing data to the console, as explained in the general note above.
 
     6. Declare the public static method `display_number_of_airplanes` (for displaying the attribute
-       `number_of_airplanes`), and add an empty implementation.
+       `number_of_airplanes`), and add an empty implementation. (Method does nothing yet)
        This method will also need the importing parameter for writing data to the console.

@@ -1,5 +1,7 @@
 # singleton class
 
+This class does not use local types.
+
     CLASS z_abapoo_singleton DEFINITION
       PUBLIC
       FINAL

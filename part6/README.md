@@ -11,16 +11,16 @@ The DDIC objects are not shown in the solution.
 
 1. Create DDIC objects:
 
-    - Domain `ZRAPH_##_AIRPLANE_WEIGHT`, type `int4`
-    - Data element `ZRAPH_##_AIRPLANE_WEIGHT`, based on that domain
-    - Database table `ZRAPH_##_AIRPLN` with fields:
+    - Domain `Z_##_AIRPLANE_WEIGHT`, type `int4`
+    - Data element `Z_##_AIRPLANE_WEIGHT`, based on that domain
+    - Database table `Z##_AIRPLANE` with fields:
 
         - `client`, type `abap.clnt`
         - `type_id` type `/dmo/plane_type_id`
-        - `weight` type `ZRAPH_##_AIRPLANE_WEIGHT`
+        - `weight` type `Z_##_AIRPLANE_WEIGHT`
 
 2. Optional: Create a data generator class, and fill the table with some values.
-You can check database table `/DMO/FLIGHT` for values used for plane type ids (or make up your own)
+You can check database table `/DMO/FLIGHT` for values used for plane type ids, or make up your own ids, for the exercises it is not necessary that you use the same ids.
 
 ### Private method calls
 
