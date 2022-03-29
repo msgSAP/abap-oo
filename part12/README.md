@@ -4,7 +4,7 @@ When you have finished this exercise, you are able to:
 
 - Raise and handle events
 
-Solution: [zcl_main_airplane_e12](solution)
+Solution: [Link](solution/solution.md)
 
 1. The class `lcl_airplane` shall declare the event `airplane_created`, and raise it whenever an instance is created.
 

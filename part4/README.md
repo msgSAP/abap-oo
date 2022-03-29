@@ -4,7 +4,7 @@ When you have finished this exercise, you are able to:
 
 - Call instance and static methods
 
-Solution: [zcl_main_airplane_e4](solution)
+Solution: [Link](solution/solution.md)
 
 1. Implement the display* methods. The importing parameter (`im_out`) is a reference to an object with a method write,
 it can be used like `out->write()` in the main program .

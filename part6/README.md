@@ -4,7 +4,7 @@ When you have finished this exercise, you are able to:
 
 - Call a method within a class
 
-Solution: [zcl_main_airplane_e6, data generator class](solution);
+Solution: [Link](solution/solution.md);
 The DDIC objects are not shown in the solution.
 
 ###	Recap: Create DDIC objects and data

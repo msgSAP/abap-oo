@@ -5,7 +5,7 @@ When you have finished this exercise, you are able to:
 - Define sub classes
 - Redefine methods from super classes in sub classes
 
-Solution: [zcl_main_airplane_e7](solution)
+Solution: [Link](solution/solution.md)
 
 1. Make the two instance attributes in the class `lcl_airplane` visible for its sub classes (`PRIVATE SECTION` → `PROTECTED SECTION`).
 

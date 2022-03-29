@@ -4,7 +4,7 @@ When you have finished this exercised, you are able to:
 
 - Create a singleton
 
-Solution: [zcl\_##\_singleton, zcl_##_singleton_main](solution)
+Solution: [Link](solution/solution.md)
 
 1. Create the global class `ZCL_##_SINGLETON`. The class should meet the following requirements:
 

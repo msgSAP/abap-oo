@@ -4,7 +4,7 @@ When you have finished this exercise, you are able to:
 
 - Create an ABAP local class
 
-Solution: [zcl_main_airplane_e2](solution)
+Solution: [Link](solution/solution.md)
 
 ### General note
 

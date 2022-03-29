@@ -7,7 +7,7 @@ When you have finished this exercise, you are able to:
 Note: The `friend` concept is mostly only used in large projects with a complex class structure
 which is thoroughly planned and where other solutions have been deeply discussed.
 
-Solution: Coming soon
+Solution: [Link](solution/solution.md)
 
 1. Use the singleton and the main program you used in the previous exercise.
 

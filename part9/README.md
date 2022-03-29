@@ -7,7 +7,7 @@ When you have finished this exercise, you are able to:
 - Propagate class based exceptions
 - Catch and handle class based exceptions
 
-Solution: [zcl_main_airplane_e9, zcx_unknown_planetype](solution)
+Solution: [Link](solution/solution.md)
 
 1. Define a global exception class `ZCX_##_UNKNOWN_PLANETYPE`.
    Choose the super class so that handling or propagating is mandatory by syntax.
@@ -16,7 +16,7 @@ Solution: [zcl_main_airplane_e9, zcx_unknown_planetype](solution)
    when technical attributes cannot be determined for a given plane type.
    Add the `RAISING` clause to the method definition, so the exception may be propagated.
 
-3. Test your program, which is up to crash in its current state with an ABAP runtime error.
+3. Test your program, which will crash in its current state with an ABAP runtime error.
    Look at the details of that error and try to find out where the error came from.
 
 4. Catch the exception at a suitable position within your program.

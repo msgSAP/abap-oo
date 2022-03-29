@@ -5,9 +5,10 @@ When you have finished this exercise, you are able to:
 - Describe polymorphy
 - Use generic programming
 
-Solution: [zcl_main_airplane_e8, zcl_main_airplane_e8_2](solution)\
-The part1 files are a solution after solving step 1, you can use it to debug and answer the last questions of step 1. 
-part2 is a solution after solving the full exercise.
+Solution: [Link](solution/solution.md)\
+The solution has two parts, the first contains the solution after implementing the first step.
+You can use it to debug and answer the last questions of step 1. 
+The second part is the full solution after implementing all steps.
 
 1. Expand your existing main method:
 
@@ -37,7 +38,7 @@ part2 is a solution after solving the full exercise.
     - Create a reference to the `lcl_carrier` class, using the `DATA` statement.
     - Remove all statements regarding the main programs internal table.
     - Create an airline object `TYPE REF TO lcl_carrier` and provide values for the constructor
-    - Append the already existing planes to the airlines plane list using the `add_airplane` method of the `lcl_carrier class`.
+    - Append the created planes to the airlines plane list using the `add_airplane` method of the `lcl_carrier class`.
     - Create more airplane objects and append them to the list.
     - Display the airlines attributes, using the `display_attributes` method of `lcl_carrier`
     - Which code is executed by calling the method `display_attributes` within `display_airplanes`?
