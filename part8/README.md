@@ -41,4 +41,5 @@ The second part is the full solution after implementing all steps.
     - Append the created planes to the airlines plane list using the `add_airplane` method of the `lcl_carrier class`.
     - Create more airplane objects and append them to the list.
     - Display the airlines attributes, using the `display_attributes` method of `lcl_carrier`
-    - Which code is executed by calling the method `display_attributes` within `display_airplanes`?
+    - The `display_attributes` method of `lcl_carrier` calls `display_attributes` for every entry in the list of airplanes.
+      Which code is executed? 
