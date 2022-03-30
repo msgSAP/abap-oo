@@ -14,6 +14,7 @@ A travel agency communicates with its business partners. Those partners shall be
     - `max_beds` type `i` as a private instance attribute
     - `constructor` importing values for `name` and `max_beds`.
     - `display_attributes` for displaying instance attributes
+    - the class does **not** use a main method, and therefor does **not** implement the interface `if_oo_adt_classrun`
 
 3. Implement the methods and activate your class.
 
