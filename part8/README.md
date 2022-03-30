@@ -5,7 +5,7 @@ When you have finished this exercise, you are able to:
 - Describe polymorphy
 - Use generic programming
 
-Solution: [Link](solution/solution.md)\
+Solution: [Link](solution/solution.md)<br>
 The solution has two parts, the first part contains the solution after implementing the first step.
 You can use it to debug and answer the last questions of step 1. 
 The second part is the full solution after implementing all steps.
