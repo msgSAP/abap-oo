@@ -39,7 +39,8 @@
     
         l_carrier->display_attributes( out ).
     
-        DATA(l_rental) = NEW lcl_rental( 'my rental' ).
+        DATA(l_rental1) = NEW lcl_rental( 'Rental1' ).
+        DATA(l_rental2) = NEW lcl_rental( 'Rental2' ).
     
       ENDMETHOD.
     ENDCLASS.

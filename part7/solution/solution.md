@@ -17,10 +17,14 @@
     
     
       METHOD if_oo_adt_classrun~main.
+        DATA l_basic_airplane TYPE REF TO lcl_airplane.
         DATA l_cargo_plane TYPE REF TO lcl_cargo_plane.
         DATA l_passenger_plane TYPE REF TO lcl_passenger_plane.
     
         lcl_airplane=>display_number_of_airplanes( out ).
+    
+        l_basic_airplane = NEW #( im_name = 'Basic Plane' im_planetype = 'Boeing' ).
+        l_basic_airplane->display_attributes( out ).
     
         l_cargo_plane = NEW #( im_name = 'Cargo Plane' im_planetype = 'Boeing' im_max_cargo = 1000 ).
         l_cargo_plane->display_attributes( out ).
