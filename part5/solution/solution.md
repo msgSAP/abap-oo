@@ -81,13 +81,13 @@
     
     CLASS lcl_airplane IMPLEMENTATION.
       METHOD constructor.
-        me->name = im_name.
-        me->planetype = im_planetype.
+        name = im_name.
+        planetype = im_planetype.
         lcl_airplane=>number_of_airplanes = lcl_airplane=>number_of_airplanes + 1.
       ENDMETHOD.
     
       METHOD display_attributes.
-        im_out->write( |{ me->name }: { me->planetype }| ).
+        im_out->write( |{ name }: { planetype }| ).
       ENDMETHOD.
     
       METHOD display_number_of_airplanes.
