@@ -14,6 +14,8 @@ and provide an interface for users, which will be called `lif_partner`.
    The only method that shall be provided in the interface is `display_partner`.
    Think about what role `lcl_carrier`, `lcl_rental` and `lcl_hotel` have to fulfill.
 
+   ![uml template](10_UML.png)
+
 2. Copy the interface `lif_partner` and the class `lcl_rental` to the local types of your class.
 
         INTERFACE lif_partner.
@@ -43,10 +45,9 @@ and provide an interface for users, which will be called `lif_partner`.
         
         ENDCLASS.
 
-4. Make class `lcl_carrier` implement interface `lif_partner`.
+3. Make class `lcl_carrier` implement interface `lif_partner`.
 
-5. Create some objects of `lcl_rental` and `lcl_carrier` in your main program.
+4. Create some objects of `lcl_rental` and `lcl_carrier` in your main program.
 
 (Usage of the interface is part of the next exercise.)
 
-![uml template](10_UML.png)

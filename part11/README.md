@@ -10,13 +10,15 @@ Solution: [Link](solution/solution.md)
 1. The class `lcl_travel_agency` shall be added to the current UML diagram (see below). 
    It shall be able to access the classes `lcl_rental`, `lcl_carrier` and `lcl_hotel` using the interface `lif_partner`.
 
+   ![img.png](11_UML.png)
+
 2. Create the local class `lcl_travel_agency` in the following way:
 
     - The travel agency shall add business partners (airlines, rentals, hotels) to its internal table `partners` by using the method `add_partner`.
     - Which type do the internal table and the parameter of `add_partner` have?
     - Using the method `display_agency_partners`, an agency shall be able to display its partners’ data.
 
-4. Switch to your main program.
+3. Switch to your main program.
 
     - Create an object of `lcl_travel_agency`.
     - Add the travel agency’s partners by using the method `add_partner`.
@@ -24,4 +26,3 @@ Solution: [Link](solution/solution.md)
     - Where does the polymorphy take place here?
     - Try tracking the program with the debugger.
 
-![img.png](11_UML.png)
