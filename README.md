@@ -1,7 +1,10 @@
 # Exercises ABAP Objects
 
-In these exercises, you can continuously use your previous solution and add the next exercise to it.
-If you need a clean state, you can also copy the solution of the previous exercise, and continue from that.
+Most exercises build onto the previous parts.
+- You can continuously work in one class, and add the changes to a single main class.
+- You can also duplicate your work after each exercise, and do the changes for the next exercise in the new copy.
+  The solutions use this approach, adding numbers at the end of the class name (e.g. `Z_ABAPOO_MAIN_03`) 
+- If you need a clean state, you can also copy the solution of the previous exercise, and continue from that.
 
 ## Chapters
 
