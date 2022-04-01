@@ -27,7 +27,7 @@ Create the private instance method `get_technical_attributes` within class `lcl_
 2. The method shall export the planes weight in parameter ex_weight.
 3. The export parameter shall be filled with the value read from the database table created in the step above, queried on the given plane type.
 4. If there is no record in the table for the given plane type, then the default value weight: 100.000 shall be returned.
-Without the optional step 2 above, the select will never find data, and the default value will always be returned, that's ok.
+Without the optional step (data generator) below, the select will never find data, and the default value will always be returned, that's ok.
 Otherwise you should see the values you have stored in the database table for a corresponding planetype.
 5. Test your method `get_technical_attributes`
 
