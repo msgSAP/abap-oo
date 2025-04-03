@@ -111,7 +111,7 @@
     
       METHOD get_technical_attributes.
         SELECT SINGLE weight
-            FROM zoo_airplane
+            FROM z##_airplane
             WHERE type_id = @im_planetype
             INTO @ex_weight.
     

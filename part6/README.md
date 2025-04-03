@@ -15,8 +15,8 @@ Create DDIC objects:
 2. Data element `Z_##_AIRPLANE_WEIGHT`, based on that domain
 3. Database table `Z##_AIRPLANE` with fields:
 
-    - `client`, type `abap.clnt`
-    - `type_id` type `/dmo/plane_type_id`
+    - `client`, type `abap.clnt` (key field)
+    - `type_id` type `/dmo/plane_type_id` (key field)
     - `weight` type `Z_##_AIRPLANE_WEIGHT`
 
 ### Private method calls
