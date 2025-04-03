@@ -144,7 +144,7 @@
             WHERE type_id = @im_planetype
             INTO @ex_weight.
     
-        IF sy-subrc NE 0.
+        IF sy-subrc <> 0.
           RAISE EXCEPTION TYPE zcx_oo_unknown_planetype.
         ENDIF.
       ENDMETHOD.

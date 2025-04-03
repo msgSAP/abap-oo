@@ -113,7 +113,7 @@ The code of the exception class is completely generated after using the "new cla
             WHERE type_id = @im_planetype
             INTO @ex_weight.
     
-        IF sy-subrc NE 0.
+        IF sy-subrc <> 0.
           RAISE EXCEPTION TYPE zcx_oo_unknown_planetype.
         ENDIF.
       ENDMETHOD.
@@ -418,7 +418,7 @@ The exception class uses message `001` of message class `Z_ABAPOO_TEXTS`. Use yo
             WHERE type_id = @im_planetype
             INTO @ex_weight.
     
-        IF sy-subrc NE 0.
+        IF sy-subrc <> 0.
           RAISE EXCEPTION TYPE zcx_oo_unknown_planetype_2 EXPORTING im_planetype = im_planetype.
         ENDIF.
       ENDMETHOD.

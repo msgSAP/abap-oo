@@ -115,7 +115,7 @@
             WHERE type_id = @im_planetype
             INTO @ex_weight.
     
-        IF sy-subrc NE 0.
+        IF sy-subrc <> 0.
           ex_weight = 100000.
         ENDIF.
       ENDMETHOD.
