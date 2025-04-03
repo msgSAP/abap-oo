@@ -22,6 +22,7 @@ A travel agency communicates with its business partners. Those partners shall be
 
 5. Let `Z_##_HOTEL` implement this interface.
 
-6. Switch back to your main class and replace local interface `lif_partner` with global interface `Z_##_PARTNER`.
+6. Switch back to your main class, and in local types remove the `lif_partner` interface.
+   Use the global `Z_##_PARTNER` interface instead.
 
 7. Create some hotels and add them to the business partners of your travel agency.

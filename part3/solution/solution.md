@@ -16,22 +16,29 @@
     CLASS Z_ABAPOO_MAIN_03 IMPLEMENTATION.
     
     
-      METHOD if_oo_adt_classrun~main.
-    
-        DATA l_airplane TYPE REF TO lcl_airplane.
-        DATA l_airplanes TYPE TABLE OF REF TO lcl_airplane.
-    
-        l_airplane = NEW lcl_airplane( ).
-        APPEND l_airplane TO l_airplanes.
-    
-        l_airplane = NEW lcl_airplane( ).
-        APPEND l_airplane TO l_airplanes.
-    
-        APPEND NEW lcl_airplane( ) TO l_airplanes.
-    
-        APPEND NEW lcl_airplane( ) TO l_airplanes.
-    
-      ENDMETHOD.
+        METHOD if_oo_adt_classrun~main.
+
+            DATA l_airplane TYPE REF TO lcl_airplane.
+            DATA l_airplanes TYPE TABLE OF REF TO lcl_airplane.
+
+            l_airplane = NEW lcl_airplane( ).
+            APPEND l_airplane TO l_airplanes.
+
+            l_airplane = NEW lcl_airplane( ).
+            APPEND l_airplane TO l_airplanes.
+
+            l_airplane = NEW lcl_airplane( ).
+            APPEND l_airplane TO l_airplanes.
+
+            l_airplane = NEW lcl_airplane( ).
+            APPEND l_airplane TO l_airplanes.
+
+            " Another way to do this:
+            " DO 4 TIMES.
+            "     APPEND NEW lcl_airplane( ) TO l_airplanes.
+            " ENDDO.
+
+        ENDMETHOD.
     ENDCLASS.
 
 # Local Types

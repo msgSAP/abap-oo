@@ -16,7 +16,8 @@ and provide an interface for users, which will be called `lif_partner`.
 
    ![uml template](10_UML.png)
 
-2. Copy the interface `lif_partner` and the class `lcl_rental` to the local types of your class.
+2. Copy the interface `lif_partner` and the class `lcl_rental` to the "local types" of your class. 
+   The interface has to be at the top of "local types", before it is used in the class definitions. 
 
         INTERFACE lif_partner.
           METHODS display_partner

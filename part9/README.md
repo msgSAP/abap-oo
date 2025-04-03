@@ -36,3 +36,7 @@ OPTIONAL:
     - add a message to the message class: “Unknown plane type.”
     - use the code template `textIdExceptionClass` to add a constant for that message to the exception class (public area).
     - change the constructor implementation so that it uses this message as default message.
+
+7. Check your code in `ZABAP010_##_ITAB_LOOP`. You should be able to better understand what is happening there now.
+   You can read more about "table expressions" by searching the term in the ABAP Language Help, including the information
+   that it can throw the `CX_SY_ITAB_LINE_NOT_FOUND`. This is an example for a dynamic check exception class
