@@ -21,14 +21,14 @@ The second part is the full solution after implementing all steps.
     - Which code is executed by calling `display_attributes` – the original method from the super class or the redefined method from the sub classes?
     - What would happen if one of these methods would not be redefined within one of the sub classes?
 
-2. Define and implement class `lcl_carrier`, which shall encapsulate a list of airplanes that are property of an airline.
+2. Define and implement class `lcl_carrier`. It should have an internal, private, list to manage its airplanes.
 
     - Add a private instance attribute `airplanes` for that list of airplanes. Use `REF TO lcl_airplane` as line type.
     - Add a private instance attribute `name` of type string and set its value from the constructor.
 
 3. Add the following public instance methods to lcl_carrier:
 
-    - A method `add_airplane`, which adds an airplane to the airplane list within the `lcl_carrier` object.
+    - A method `add_airplane`, which adds an airplane to the airplane list within the `lcl_carrier` class.
       The importing parameter is a reference to the `lcl_airplane` class.
     - A method `display_airplanes`, which displays the airplanes from the airplane list. In that method, use the method `display_attributes` from the `lcl_airplane` class.
     - A method `display_attributes`, which displays all attributes of the carrier. Attributes are their name and the planes they own.
